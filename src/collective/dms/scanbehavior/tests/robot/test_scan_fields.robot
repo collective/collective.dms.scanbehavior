@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Scan fields of the "Scan metadata" behavior, on the ScannedDocument test type
-...            (profiles/testing). Version-independent: Plone selectors are in ui_plone*.robot.
+...            (profiles/testing). Plone selectors are in ui_plone6.robot.
 Resource  scanbehavior.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers
