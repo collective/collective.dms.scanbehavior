@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-2.0.0 (unreleased)
+2.0.0 (2026-12-01)
 ------------------
 
 - Migrated to Plone 6.2 / Python 3 (Plone 4 dropped), based on the work started by
